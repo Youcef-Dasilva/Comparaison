@@ -1,0 +1,9 @@
+algorithms\ImageComparator.class
+corepackage\ImageLoader.class
+corepackage\ImageSaver.class
+utils\MathUtils.class
+algorithms\HistogramComparator.class
+com\aldrin\pa\PA.class
+corepackage\MyImage.class
+algorithms\PixelBasedComparator.class
+utils\ImageConverter.class
